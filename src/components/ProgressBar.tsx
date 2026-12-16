@@ -21,7 +21,7 @@ export function ProgressBar({
               }}
             />
           </div>
-          <p className="text-foreground font-semibold text-lg">{text}</p>
+          <p className="text-foreground font-semibold text-base">{text}</p>
         </div>
       </div>
       <div className="hidden md:flex">

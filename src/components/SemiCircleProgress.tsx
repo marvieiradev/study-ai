@@ -52,7 +52,7 @@ export function SemiCircleProgress({
         />
       </svg>
 
-      <p className="-mt-8 text-foreground font-semibold text-lg">{text}</p>
+      <p className="-mt-8 text-foreground font-semibold text-base">{text}</p>
     </div>
   );
 }

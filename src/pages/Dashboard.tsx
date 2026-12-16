@@ -77,14 +77,14 @@ export default function Dashboard({ studyData }: { studyData: StudyData }) {
                   <p className=" text-foreground flex flex-col gap-2">
                     {studyData?.resumo.map((item, i) => (
                       <span
-                        className="flex rounded-2xl bg-primary-light/10 text-start p-2"
+                        className="flex rounded-2xl bg-primary-light/5 text-start p-2"
                         key={i}
                       >
                         {item}
                       </span>
                     ))}
                   </p>
-                  {studyData?.resumo.length <= 0 && <p>Sem Dados</p>}
+                  {studyData?.resumo.length <= 0 && <p className="font-semibold">Sem Dados</p>}
                 </CardContent>
               </Card>
             </div>
@@ -116,7 +116,7 @@ export default function Dashboard({ studyData }: { studyData: StudyData }) {
                         <TbBulbFilled className="h-5 w-5" />
                       </InsightsCard>
                     ))}
-                    {studyData?.dicas.length <= 0 && <p>Sem Dados</p>}
+                    {studyData?.dicas.length <= 0 && <p className="font-semibold">Sem Dados</p>}
                   </div>
                 </CardContent>
               </Card>
@@ -137,7 +137,7 @@ export default function Dashboard({ studyData }: { studyData: StudyData }) {
                         <IoSparklesSharp className="h-5 w-5" />
                       </InsightsCard>
                     ))}
-                    {studyData?.insights.length <= 0 && <p>Sem Dados</p>}
+                    {studyData?.insights.length <= 0 && <p className="font-semibold">Sem Dados</p>}
                   </div>
                 </CardContent>
               </Card>

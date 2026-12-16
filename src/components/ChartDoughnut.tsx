@@ -42,7 +42,7 @@ export function ChartDoughnut({ data }: { data: any }) {
               className="w-3 h-3 rounded-full inline-block mr-1"
               style={{ backgroundColor: colors.primary }}
             ></span>
-            <p>Modo Quiz</p>
+            <p className="text-xs">Quiz</p>
           </div>
 
           <div className="flex gap-2 items-center">
@@ -50,7 +50,7 @@ export function ChartDoughnut({ data }: { data: any }) {
               className="w-3 h-3 rounded-full inline-block mr-1"
               style={{ backgroundColor: colors.secondary }}
             ></span>
-            <p>Modo Completar</p>
+            <p className="text-xs">Completar</p>
           </div>
 
           <div className="flex gap-2 items-center">
@@ -58,7 +58,7 @@ export function ChartDoughnut({ data }: { data: any }) {
               className="w-3 h-3 rounded-full inline-block mr-1"
               style={{ backgroundColor: colors.success }}
             ></span>
-            <p>Modo Responder</p>
+            <p className="text-xs">Responder</p>
           </div>
         </div>
       </div>

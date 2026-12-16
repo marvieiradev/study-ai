@@ -94,15 +94,15 @@ export default function DashboardMetrics() {
             {validBarData ? (
               <ChartBar data={metrics.history} />
             ) : (
-              <div className="flex w-full h-35 justify-center items-center bg-primary/10 rounded-2xl">
-                <p className="text-lg text-foreground">Sem dados</p>
+              <div className="flex w-full h-35 justify-center items-center bg-primary/5 rounded-2xl">
+                <p className="text-lg text-foreground font-semibold">Sem dados</p>
               </div>
             )}
             {validDoughnutData ? (
               <ChartDoughnut data={dataChartDoughnut} />
             ) : (
-              <div className="flex w-full h-35 justify-center items-center bg-primary/10 rounded-2xl">
-                <p className="text-lg text-foreground">Sem dados</p>
+              <div className="flex w-full h-35 justify-center items-center bg-primary/5 rounded-2xl">
+                <p className="text-lg text-foreground font-semibold">Sem dados</p>
               </div>
             )}
           </div>
